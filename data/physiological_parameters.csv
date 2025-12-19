@@ -1,0 +1,36 @@
+parameter,value,unit,population,source
+body_weight,1.2,kg,extreme_preterm,Clinical definition
+body_weight,1.5,kg,preterm,Clinical definition
+body_weight,3.5,kg,term_infant,Standard reference
+body_weight,70,kg,adult,Standard reference
+plasma_volume_per_kg,50,mL/kg,neonatal,Shaffer 1987
+blood_volume_per_kg,85,mL/kg,neonatal,Standard reference
+transferrin_concentration,100,mg/dL,extreme_preterm,Kaneko 1999
+transferrin_concentration,150,mg/dL,preterm,Kaneko 1999
+transferrin_concentration,250,mg/dL,term_infant,Standard reference
+transferrin_concentration,300,mg/dL,adult,Standard reference
+transferrin_molecular_weight,80000,g/mol,universal,Biochemistry reference
+transferrin_binding_sites,2,sites/molecule,universal,Aisen 1978
+iron_saturation,0.50,fraction,nicu_standard,Lind 2003
+gfr_percentage_of_normal,0.30,fraction,extreme_preterm,Vanpee 1992
+gfr_normal_pediatric,30,mL/min/1.73m2,pediatric,Standard reference
+aluminum_clearance_fraction_of_gfr,0.80,fraction,universal,Yokel 2001
+aluminum_molecular_weight,27,g/mol,universal,Periodic table
+vaccine_aluminum_dose_dtap,250,μg,standard,Product insert
+vaccine_aluminum_dose_hepb,250,μg,standard,Product insert
+vaccine_aluminum_dose_pcv13,125,μg,standard,Product insert
+vaccine_aluminum_dose_hexavalent,820,μg,standard,Product insert
+nanoparticle_primary_size_min,10,nm,adjuvant,Khan 2013
+nanoparticle_primary_size_max,100,nm,adjuvant,Khan 2013
+nanoparticle_surface_area,500,m2/g,adjuvant,Materials science est.
+bulk_aluminum_surface_area,1,m2/g,bulk,Materials science ref.
+heart_rate_adult,70,bpm,adult,Standard reference
+heart_rate_term,130,bpm,term_infant,Standard reference
+heart_rate_preterm,150,bpm,preterm,Rios 2012
+circulation_time_adult,60,seconds,adult,Standard reference
+circulation_time_term,30,seconds,term_infant,Estimated
+circulation_time_preterm,20,seconds,preterm,Estimated
+post_vaccination_fever_incidence,0.40,fraction,infant,Esposito 2005
+fever_threshold,38.5,celsius,clinical,Standard reference
+bbb_permeability_increase_with_fever,yes,qualitative,general,Sharma 2012
+macrophage_translocation,yes,qualitative,demonstrated,Gherardi 2001; Eidi 2015
